@@ -101,5 +101,5 @@ You could modify the server.js file in order to reflect the difference after you
 git add . 
 git status 
 git commit -m "message" 
-git push origin master
+git push origin main
 ```
